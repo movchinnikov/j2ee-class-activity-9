@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Class Activity 11</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/styles.css}">
+</head>
+<body>
+    <div class="container">
+        <h2>Dashboard</h2>
+        <p class="subtitle">Authentication successful</p>
+        
+        <div class="alert alert-success">
+            <strong>Welcome back, <span th:text="${username}">User</span>!</strong> You have successfully authenticated into the secure area.
+        </div>
+        
+        <form th:action="@{/logout}" method="post">
+            <button type="submit" class="btn btn-secondary">Logout</button>
+        </form>
+    </div>
+</body>
+</html>
