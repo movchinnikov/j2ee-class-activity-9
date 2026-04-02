@@ -1,4 +1,4 @@
-# Class Activity 11 Spring Boot Application
+# Class Activity 9 Spring Boot Application
 
 This project implements Class Activity 11 using Spring Boot, Spring Security, Spring Data JPA, MySQL, and Thymeleaf. It provides standard user authentication, including login and signup functionalities.
 
@@ -17,7 +17,7 @@ This project implements Class Activity 11 using Spring Boot, Spring Security, Sp
    ```bash
    ./run.sh
    ```
-4. Access the application on `http://localhost:8080`.
+4. Access the application on `http://localhost:18080`.
 
 ## Architecture Details
 - Port `3306` inside the container `j2ee_mysql` is mapped to your localhost `3306`.
